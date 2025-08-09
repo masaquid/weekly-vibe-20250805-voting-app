@@ -1,0 +1,24 @@
+{
+  "id": "vote_1754384400792_mih8ge",
+  "question": "明日の朝、何食べる？",
+  "choices": [
+    {
+      "id": "choice_noxbos9e",
+      "text": "目玉焼き",
+      "votes": 0
+    },
+    {
+      "id": "choice_yyfyag8a",
+      "text": "焼き鮭",
+      "votes": 1
+    },
+    {
+      "id": "choice_7iru2qsy",
+      "text": "何も食べない",
+      "votes": 0
+    }
+  ],
+  "passwordHash": "b143d9630f3b1c12684bf82f8f1442443cf15ff8dc70c370ac638ba3b5b1bd9e",
+  "createdAt": "2025-08-05T09:00:00.952Z",
+  "expiresAt": "2025-08-08T09:00:00.952Z"
+}

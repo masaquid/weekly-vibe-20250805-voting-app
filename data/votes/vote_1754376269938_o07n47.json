@@ -1,0 +1,19 @@
+{
+  "id": "vote_1754376269938_o07n47",
+  "question": "お昼ごはんどうする？",
+  "choices": [
+    {
+      "id": "choice_p7k4q8zo",
+      "text": "ラーメン",
+      "votes": 0
+    },
+    {
+      "id": "choice_c9oia1g1",
+      "text": "パスタ",
+      "votes": 1
+    }
+  ],
+  "passwordHash": "b143d9630f3b1c12684bf82f8f1442443cf15ff8dc70c370ac638ba3b5b1bd9e",
+  "createdAt": "2025-08-05T06:44:30.125Z",
+  "expiresAt": "2025-08-08T06:44:30.125Z"
+}
